@@ -6,7 +6,7 @@
 <p><span class="auto-style10">A small clock that displays the time in words in Dutch, English, French and 
 German.<br />The clock is able to receive time via NTP from the internet. <br />
 Settings can be controlled via a webpage, PC and Bluetooth LE.</span><br />
-Also info here: <a href="https://ednieuw.home.xs4all.nl/Woordklok/ESP32C3AndMore/ESP32C3ClockAndMoreV.html">  
+Also info here: <a href="https://ednieuw.nl/Woordklok/ESP32C3AndMore/ESP32C3ClockAndMoreV.html">  
 On my home page for the latest info</a>.	
 <p><span class="auto-style10">The clock is built with an ESP32-C3-12F kit.</span><br class="auto-style10" />
 <span class="auto-style10">The software is written with the Arduino IDE 1.8.19.</span><br class="auto-style10" />
@@ -62,7 +62,7 @@ and IOT33, the Arduino RP2040 Connect and Raspberry Pico W.<br />
 The RP2040 Connect is my favorite at the moment while it pins are compatible with the Arduino 
 Nano / Every and my designed printed circuit boards (PCB) can still be used, it has a lot a memory and more than enough speed 
 for my projects<br />
-A <a href="https://ednieuw.home.xs4all.nl/Woordklok/Pocuter/PocuterWordClockV.html">kickstarter project</a> using the 
+A <a href="https://ednieuw.nl/Woordklok/Pocuter/PocuterWordClockV.html">kickstarter project</a> using the 
 ESP32-C3 with an OLED display forced me to study this architecture. <br />
 A piece of cake was my first thought and I started to convert the word clock 
 into the ESP-C3.<br />
@@ -72,9 +72,9 @@ But many libraries are different and changing from 5V and 3.3V was needed.&nbsp;
 <br />
 The result is the program and design below.&nbsp; <br />
 Everything works and the time is displayed in words in the display.<br />
-The program's origin was a <a href="https://ednieuw.home.xs4all.nl/Woordklok/Bouwpakket/WoordklokWitteLEDs.html">word 
+The program's origin was a <a href="https://ednieuw.nl/Woordklok/Bouwpakket/WoordklokWitteLEDs.html">word 
 clock running with an ATMEGA328 </a>processor. The software was then converted 
-to be used with <a href="https://ednieuw.home.xs4all.nl/Woordklok/Bouwpakket/WoordklokSK6812.htm">SK6812 RGBW</a> or<a href="https://ednieuw.home.xs4all.nl/Woordklok/Bouwpakket/Woordklok-Kleur.htm">WS2812 
+to be used with <a href="https://ednieuw.nl/Woordklok/Bouwpakket/WoordklokSK6812.htm">SK6812 RGBW</a> or<a href="https://ednieuw.nl/Woordklok/Bouwpakket/Woordklok-Kleur.htm">WS2812 
 RGB</a> LED-strips. Time was received with a DCF77 receiver.<br />
 <br />
 This ESP32-C3 program is able to connect to a NTP service on the internet and is 
@@ -151,7 +151,7 @@ kOhm LDR to ground. The pin A2 is connected to GPIO 02.</p>
 of the LDR readings are printed every second. With the options minimum, maximum 
 and slope in the menu the light intensity of the display can be controlled<br />
 <br />
-<a href="https://ednieuw.home.xs4all.nl/Woordklok/LDR/GL55xxLDRs.html">More about the LDR and it types</a><br />
+<a href="https://ednieuw.nl/Woordklok/LDR/GL55xxLDRs.html">More about the LDR and it types</a><br />
 </p>
 <p style="width: 840px" class="auto-style10">
 <img alt="LDR schakeling" src="Pics/LDR.jpg" width="391" /></p>
@@ -319,7 +319,7 @@ your internet addresses (URL).</span><br class="auto-style10" />
 <span class="auto-style10">Or</span><br class="auto-style10" />
 <span class="auto-style10">Open the BLE terminal app. Look for the WordClock to connect to and connect.</span><br class="auto-style10" />
 <span class="auto-style10">BLE connection can be made with my app
-<a href="https://ednieuw.home.xs4all.nl/BLESerial/BLESerialPRO.html">BLE Serial 
+<a href="https://ednieuw.nl/BLESerial/BLESerialPRO.html">BLE Serial 
 pro</a> on the
 <a href="https://apps.apple.com/nl/app/ble-serial-pro/id1632245655?l=en">app 
 store</a> for Apple IOS devices. </span> <br class="auto-style10" />
